@@ -1,5 +1,10 @@
 # Change Log
 
+## 3.4.5 (Dec 13, 2026)
+
+- Bump libtubus dependency to version 1.3.2
+- Bump libwormhole dependency to version 1.3.4
+
 ## 3.4.4 (Nov 11, 2026)
 
 - fix of the email rendezvous silent failure
